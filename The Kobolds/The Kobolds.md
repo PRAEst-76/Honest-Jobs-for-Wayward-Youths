@@ -1,0 +1,67 @@
+![joyful-medieval-adventure_934697-20256](joyful-medieval-adventure_934697-20256.jpg)
+# The Kobolds
+
+A Random Dungeon supplement for Honest Jobs for Wayward Youths by [PRAEst76 (Peter Adams)](https://www.escapism.fi/praest76)
+
+
+## Contents 
+
+- [Introduction](#introduction)
+- [The Trials](#the-trials)
+    - [The Ancient Temple](#the-ancient-temple)
+    - The Lair of Biria
+
+## Introduction
+
+These adventures are meant to be played as part of the larger [Honest Jobs for Wayward Youths](../Honest%20Jobs%20for%20Wayward%20Youths/Honest%20Jobs%20for%20Wayward%20Youths.md) campaign and is geared towards new players aged between 6-9. Players are expected to play child characters with whom they will learn and explore, and the contents of the adventures are mainly puzzle solving and role-playing with minimal and/or avoidable non-lethal combat.
+
+### The Kobolds
+
+*The Kobolds* is actually a club for the orphans raised by Tavern owners and former adventurers, Sal and Murre Frumburger, that has been run for many years by their friend Gilmar Grutto where he teaches them survival skills and moral lessons.
+
+### Pranish's Dungeons
+
+While Gilmar will lead or send the Kobolds into strange lost dungeons, they are in fact travelling through a disguised portal into a forgotten magical maze that  Gilmar and his friends discovered many years ago. It is enchanted by old magics that the aged conjurer Pranish Spek has been studying for many years. He has learned how to reconfigure the layout of the dungeon to his requirements. His unseen servants then set up any required items or props before Gilmar opens the secret portal in a new location and sends The Kobold Club down on another trial.
+
+The dungeons are randomised using the [One Page Dungeon Generator](https://watabou.github.io/one-page-dungeon) from Watabou's [Procgen Arcana](https://watabou.github.io/), then customised.
+
+## The Trials
+
+- [The Ancient Temple](#the-ancient-temple)
+- [The Lair of Biria](#the-lair-of-biria)
+
+## The Ancient Temple
+
+Gilmar wants the Kobolds to decend into the dungeon to retrieve the lost Flail of Gord Hamden then bring it back to him.
+
+![ancient_temple](randomdungeons/ancient_temple.png)
+
+> For almost a millenium the mausoleum of Leri was considered lost until it was discovered recently, buried beneath this very building. No-one has set for in it's corridors for a thousand years. It is believed that the legendary warrior Gord is entombed within. I want to to find his crypt and retrieve his helmet, The ancient Helm of Gord and bring it back to me as proof. The mausoleum of Leri is also home to a highly valued species of berries, that I've called Leri berries. I wish you to bring me five of these. They may have magical properties.
+
+1. A huge iron gate is to the south. It is locked with a key that has been taken by the giant rat.
+2. Roof is cracked letting light through. The Leri berries grown in a few vines along the wall.  Characters can pick up to 20. The Helm of Gord and 15gp are in his tomb.
+3. This appears to be a ritual chamber. There is a stone table in the middle of the room. From a crack in the wall a giant rat will appear when the heroes enter the room. The rats nest contains the key for the iron door.
+4. Gargoyle statue next to locked door. Mouth is open. Door will open if the gargoyle is fed the berries.
+5. Secret room. Chest inside containing 40 gp and a cloak of elvenkind.
+6. Writing on the wall reads: Kelkan eats the fire berries.
+7. A ghoul inhabits this room. It guards a statue worth 25gp
+
+[Original random One Page Dungeon seed](https://watabou.github.io/one-page-dungeon/?seed=265036584&tags=temple,ordered,crumbling,secret,flat,no backdoor,dangerous,medium,compact,tomb,multi-level,cramped&name=Ancient%20Temple)
+
+## The Lair of Biria
+
+Biria is a giant spider that has been sending her children out to terrorise the city at night. The Kobolds need to investigate and stop her if possible.
+
+![lair_of_biri](randomdungeons/lair_of_biri.png)
+
+*The lair of Biri is situated high in the Helltooth mountains. These days it is overrun with snakes. It is said that the lair is rich with ancient books.*
+
+1. A lavishly decorated wooden door to the west.
+2. A still warm body of a halfling, a chainmail, a vorpal spear and candles nearby.
+3. A weird, unnaturally heavy statuette hovering in the middle of the small room.
+4. A puddle of murky water, tells an unwanted truth when drank from.
+
+[Original random One Page Dungeon seed](https://watabou.github.io/one-page-dungeon/?seed=1459830918&tags=chaotic,square,winding,multi-level,medium,crumbling,no backdoor,deep,dangerous,secret,treasure)
+
+---
+[The Kobolds](The Kobolds.md) - Version 0.3 (2026.12.05)
