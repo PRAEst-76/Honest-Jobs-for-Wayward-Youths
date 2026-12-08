@@ -3,11 +3,17 @@
 
 A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](https://www.escapism.fi/praest76)
 
+**Warning:**
+
+*Dungeon Masters/Refereers only. Don't read this is you are a player as it will spoil any sense of discovery.*
+
+---
 ## Contents
 
 - [Introduction](#introduction)
 - [Characters](#characters)
     - [Player Characters](#player-characters)
+	    + [Example Character Sheet](#example-character-sheet)
     - [Non-player Characters](#non-player-characters)
 	    + [Sal Frumburger](#sal-frumburger)
 - [Quests](Quests.md)
@@ -17,20 +23,24 @@ A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](h
     - Up on the roof
     - Silly Woman
     - [Hop to It](#hop-to-it)
-    - [**The Kobolds**](The%20Kobolds/The%20Kobolds.md)**
+    - [**The Kobolds**](The%20Kobolds/The%20Kobolds.md)
 - Areas
     - Tavern
     - Street
     - Cellar 
     - Sewers
     - Market 
-  
+
+---
 ## Introduction
 
 This is a campaign designed to introduce new players, particularly kids, to Dungeons & Dragons. 
 
 It is based on the city of Neverwinter in the Forgotten Realms bit could be any large fantasy city in any realm. 
 
+*[Return to contents](#contents)*
+
+---
 ## Characters
 
 ### Player Characters
@@ -50,36 +60,42 @@ Creating custom races on D&D Beyond is restrictive but possible, such as a Human
 
 A custom racial variant would be required for every race that may possibly be used in your game, however you can then customise child aspects for each race.
 
+### Example Character Sheet
+
+Notice there are no levels or classes and STR, DEX, INT and WIS are reduced from adult characters.
+
+|                     | Basic  |  Bonus |
+|---------------------|---|---|
+|   **Player name**   | Peter  |   |
+|   **Character name**| Trench  |   |
+|   **Species**       | Human  |   |
+|                     |   |   |
+|   **STR**           | 8  | -1  |
+|   **DEX**           | 16  | +3  |
+|   **CON**           | 9  | -1  |
+|   **WIS**           | 4  | -2  |
+|   **INT**           | 6  | -3  |
+|   **CHA**           | 16  | +3  |
+
 ### Non-player Characters
 
-![Sal Frumburger](Characters/Sal%20Frumburger.jpg)
+![Sal Frumburger](Characters/Sal%20Frumburger-128.jpg)
 Sal Frumburger
+Retired adventurer and owner of the Frumburger Tavern
 
-![Murre Frumburger](Characters/Murre%20Frumburger.jpg)
+![Murre Frumburger](Characters/Murre%20Frumburger-128.jpg)
 Murre Frumburger
+Retired adventurer and cook at the Frumburger Tavern
 
-![Grutto](Characters/Grutto.jpg)
+![Grutto](Characters/Gilmar%20Grutto-128.jpg)
 Gilmar Grutto
 
-![Prannish Spek](Characters/Prannish%20Spek.jpg)
+![Prannish Spek](Characters/Prannish%20Spek-128.jpg)
 Pranish Spek
 
+*[Return to contents](#contents)*
+
 ---
-### Character Sheet
-
-|                     |   |   |
-|---------------------|---|---|
-|   **Player name**   |   |   |
-|   **Character name**|   |   |
-|   **Species**       |   |   |
-|                     |   |   |
-|   **STR**           |   |   |
-|   **DEX**           |   |   |
-|   **CON**           |   |   |
-|   **WIS**           |   |   |
-|   **INT**           |   |   |
-|   **CHA**           |   |   |
-
 ## Quests
 
 - Serving Suggestions
@@ -90,6 +106,9 @@ Pranish Spek
 - [Hop to It](#hop-to-it)
 - [**The Kobolds**](The%20Kobolds/The%20Kobolds.md)
 
+*[Return to contents](#contents)*
+
+---
 ## Hop to It
 
 ### Challenge
@@ -104,9 +123,18 @@ They like sweet leaf. A trader might have some.
 
 A man says his dog is good at finding rabbits, if the players choose to go down this route the dog will chase the rabbits into darker corners before getting it's head stuck in a hole. Players will need to find some grease to work the dog free and give it a bone to keep it busy.
 
+*[Return to quests](#quests)*  
+*[Return to contents](#contents)*
+
+---
 # The Kobolds
 
+The Kobolds is a set of random adventures set around The Kobolds, a club for kids, run by dwarven ranger and retired adventurer Gilmar Grutto.
+
 [The Kobolds](The%20Kobolds/The%20Kobolds.md)
+
+*[Return to quests](#quests)*  
+*[Return to contents](#contents)*
 
 ---
 [Honest Jobs for Wayward Youths](Honest%20Jobs%20for%20Wayward%20Youths.md) - v0.7 (2026.12.05)
