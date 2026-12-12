@@ -1,7 +1,22 @@
 {
     "content": [
         {
-            "name": "Quests"
+            "name": "Characters"
+        },
+        {
+            "name": "Illustrations"
+        },
+        {
+            "name": "Maps"
+        },
+        {
+            "name": "The Kobolds"
+        },
+        {
+            "name": "Honest Jobs for Wayward Youths"
+        },
+        {
+            "name": "README"
         }
     ]
 }
