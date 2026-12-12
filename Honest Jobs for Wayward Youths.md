@@ -11,9 +11,11 @@ A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](h
 ![https://imgtree.co/direct/xoZ_iolZ.png](https://imgtree.co/direct/xoZ_iolZ.png)
 # Introduction
 
-This is a campaign designed to introduce new players, particularly kids, to Dungeons & Dragons. 
+This is a campaign designed to introduce new players, particularly kids, to Dungeons & Dragons. For new players the basic rules are free on [D&D Beyond](https://www.dndbeyond.com/sources/dnd/br-2024) and are more than enough to run starter campaigns.
 
-It is based on the city of Neverwinter in the Forgotten Realms bit could be any large fantasy city in any realm. 
+HJfWY is based in the city of Neverwinter in the Forgotten Realms but could be any large fantasy city in any realm. 
+
+The game can be run as a traditional pencil and paper tabletop game or using one of the popular Virtual Table Tops as a more modern interactive game.
 
 ---
 # Characters
@@ -52,23 +54,50 @@ Notice there are no levels or classes and STR, DEX, INT and WIS are reduced from
 |   **INT**           | 6  | -3  |
 |   **CHA**           | 16  | +3  |
 
-### Non-player Characters
+## Non-player Characters
 
 ![Sal Frumburger](Characters/Sal%20Frumburger-128.jpg)
-#### Sal Frumburger
+### Sal Frumburger
 Retired adventurer and owner of the Frumburger Tavern
 
 ![Murre Frumburger](Characters/Murre%20Frumburger-128.jpg)
-#### Murre Frumburger
+### Murre Frumburger
 Retired adventurer and cook at the Frumburger Tavern
 
 ![Grutto](Characters/Gilmar%20Grutto-128.jpg)
-#### Gilmar Grutto
+### Gilmar Grutto
 Retired adventurer and leader of the Kobolds
 
 ![Prannish Spek](Characters/Prannish%20Spek-128.jpg)
-#### Pranish Spek
+### Pranish Spek
 Retired adventurer and sterreotypical absent minded wizard.
+
+---
+## The Frumburger Tavern
+> You've been living at the tavern for as long as you remember. Adopted by Sal Frumburger after your parents were killed when you were only little when an elephant sat on them during a circus performance. Now you are old enough, you help out in the inn but Sal hopes that you will decide what you want to do soon and go out and seek your fortune.
+
+Protagonist/s are still children.
+
+#### Purpose
+Get the players to do some simple jobs and try various class roles before deciding on a class.
+
+#### Outcomes
+This should encourage the players to seek fortune and employment, leading to The Lost Mines of Phandelver.
+
+#### Location Info
+It's a Tavern in Neverwinter.
+
+#### Activities and Interactions
+Sal will give a few simple jobs. Fetch quests. Strength and Stamina tests. Maybe some inteligence tests.
+
+An old wizard gives a fetch quest.
+Don't go into the sewers. Even though there may be adventure to be had.
+
+#### Menu
+- Burgers 5sp
+- Chips 4sp
+- Pie 20sp
+- Firey Berry juice 5gp
 
 ---
 # Quests
@@ -82,10 +111,6 @@ Retired adventurer and sterreotypical absent minded wizard.
 - [**The Kobolds**](The%20Kobolds/The%20Kobolds.md)
 
 ---
-## Town Quests
-
-Quests based in the tavern and local environs.
-
 ### Serving Suggestion
 
 It's a busy night at the tavern and the kids need to help out by taking and returning orders.
@@ -133,6 +158,8 @@ While Gilmar will lead or send the Kobolds into strange lost dungeons, they are 
 
 The dungeons are randomised using the [One Page Dungeon Generator](https://watabou.github.io/one-page-dungeon) from Watabou's [Procgen Arcana](https://watabou.github.io/), then customised.
 
+All dungeons have an entrance and exit and can be played as a complete adventure, otherwise the exit can be removed/sealed.
+
 ---
 ### The Ancient Crypt
 
@@ -154,6 +181,26 @@ Gilmar wants the Kobolds to decend into the dungeon to find the resting place of
 [Original random One Page Dungeon seed](https://watabou.github.io/one-page-dungeon/?seed=265036584&tags=temple,ordered,crumbling,secret,flat,no%20backdoor,dangerous,medium,compact,tomb,multi-level,cramped&name=Ancient%20Temple)
 
 ---
+
+#### Giant Centipede 
+_Small beast, unaligned_
+
+**Armor Class** 13 (natural armor)    
+**Hit Points** 4 (1d6 + 1)    
+**Speed** 30 ft., climb 30 ft. 
+
+| STR     | DEX     | CON     | INT     | WIS     | CHA     |
+|---------|---------|---------|---------|---------|---------|
+| 5 (−3)  | 14 (+2) | 12 (+1) | 1 (−5)  | 7 (−2)  | 3 (−4)  |  
+
+**Senses** blindsight 30 ft., passive Perception 8    
+**Languages** --    
+**Challenge** 1/4 (50 XP) 
+
+### Actions    
+**Bite.** _Melee Weapon Attack:_ +4 to hit, reach 5 ft., one creature. _Hit:_ 4 (1d4 + 2) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or take 10 (3d6) poison damage. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way. 
+
+---
 ### The Lair of Bithia
 
 Bithia is a giant spider that has been sending her children out to terrorise the city at night. The Kobolds need to investigate and stop her if possible.
@@ -170,7 +217,72 @@ Bithia is a giant spider that has been sending her children out to terrorise the
 6. Secret room.
 7. Secret room.
 
+---
+
+#### Bithia (Giant Spider)
+_Large beast, unaligned_
+
+**Armor Class** 14 (natural armor)    
+**Hit Points** 26 (4d10 + 4)    
+**Speed** 30 ft., climb 30 ft. 
+
+| STR     | DEX     | CON     | INT     | WIS     | CHA     |
+|---------|---------|---------|---------|---------|---------|
+| 14 (+2) | 16 (+3) | 12 (+1) | 2 (−4)  | 11 (+0) | 4 (−3)  |  
+
+**Skills** Stealth +7    
+**Senses** blindsight 10 ft., darkvision 60 ft., passive Perception 10    
+**Languages** --    
+**Challenge** 1 (200 XP)   
+
+**Spider Climb.** The spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.    
+**Web Sense.** While in contact with a web, the spider knows the exact location of any other creature in contact with the same web.   
+**Web Walker.** The spider ignores movement restrictions caused by webbing. 
+
+### Actions    
+**Bite.** _Melee Weapon Attack:_ +5 to hit, reach 5 ft., one creature. _Hit:_ 7 (1d8 + 3) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 9 (2d8) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.    
+**Web (Recharge 5–6).** _Ranged Weapon Attack:_ +5 to hit, range 30/60 ft., one creature. _Hit:_ The target is restrained by webbing. As an action, the restrained target can make a DC 12 Strength check, bursting the webbing on a success. The webbing can also be attacked and destroyed (AC 10; hp 5; vulnerability to fire damage; immunity to bludgeoning, poison, and psychic damage). 
+
+### Description
+To snare its prey, a giant spider spins elaborate webs or shoots sticky strands of webbing from its abdomen. Giant spiders are most commonly found underground, making their lairs on ceilings or in dark, web-filled crevices. Such lairs are often festooned with web cocoons holding past victims. 
+
 [Original random One Page Dungeon seed](https://watabou.github.io/one-page-dungeon/?seed=1459830918&tags=chaotic,square,winding,multi-level,medium,crumbling,no backdoor,deep,dangerous,secret,treasure)
 
 ---
-[Honest Jobs for Wayward Youths](Honest%20Jobs%20for%20Wayward%20Youths.md) - v0.7 (2026.12.05)
+### Deathwind Caves
+
+![Deathwind Caves](randomdungeons/deathwind_caves.png)
+
+Deep under the ground something lies in wait in Deathwind Caves.
+
+1. Entrance
+2. 
+
+
+---
+
+# Resources
+
+Various resources used or recommended in the creation of this document.
+
+## General
+
+- [D&D Beyond](http://www.dndbeyond.com) - The main D&D website.
+- [The Homebrewery](https://homebrewery.naturalcrit.com/) - Format MarkDown as official-style D&D documents. 
+- [Dungeons & Markdown](https://dungeonsandmarkdown.spjak.com/) - A Visual Studio Code extension based on Homebrewery. [VS Market link](https://marketplace.visualstudio.com/items?itemName=SpjakSoftware.dungeonsandmarkdown).
+- [5thSRD](https://github.com/vitusventure/5thSRD/tree/master) - the D&D 5th Edition SRD rules in Markdown format.
+
+## Map Making
+
+- [Dungeon Scrawl](https://www.dungeonscrawl.com/) - Tool for generating and layering maps, as well as a resource for free player-made maps.
+- [Watabou's Procgen Arcana](https://watabou.github.io/) - Random maps
+- [Donjon](https://donjon.bin.sh/) - Various random generators.
+
+## Virtual Table Tops (VTTs)
+
+- [D&D Maps](https://www.dndbeyond.com/games)
+- [Roll20](https://roll20.net/welcome)
+- [Alchemy RPG](https://alchemyrpg.com/)
+
+---
+[Honest Jobs for Wayward Youths](Honest%20Jobs%20for%20Wayward%20Youths.md) - v0.8 (2026.12.12)
