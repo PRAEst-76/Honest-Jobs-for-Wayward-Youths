@@ -1,288 +1,659 @@
-![Kids](https://imgtree.co/direct/q-_u3J9k.webp)
+```metadata
+title: Honest Jobs for Wayward Youths
+description: A Dungeons & Dragons 5e campaign for young players
+tags:
+  - system:D&D 5e
+renderer: V3
+theme: 5ePHB
+snippets:
+  - name: brew_snippets
+    subsnippets:
+      - name: example snippet
+        gen: >-
+
+          The text between `\snippet title` lines will become a snippet of name
+          `title` as this example provides.
+
+
+          This snippet is accessible in the brew tab, and will be inherited if
+          the brew is used as a theme.
+bleedSize:
+  top: .125in
+  bottom: .125in
+  inner: .125in
+  outer: .125in
+safetySpace:
+  top: .25in
+  bottom: .25in
+  outer: .25in
+  inner: .5in
+trimSize:
+  width: 8.5in
+  height: 11in
+columns: '2'
+columnGutter: .125in
+license: None
+legalAuthors: ''
+
+```
+```css
+
+
+```
+
+{{frontCover}}
+
+{{imageMaskEdge2,--offset:10%,--rotation:180
+![Wayward Youths](Illustrations/waywardyouth.jpg){width:800px,position:absolute,top:0px}
+}}
+
+{{artist,top:30px,left:70%
+*"Street urchins in a high-fantasy city, fantasy art style, ethereal atmosphere, magical elements"*
+[FLUX.2 Klein 9B.](https://pixlr.com/community/6b1ed021a44f3a6065dc9987)
+}}
+
+![D&D](clipart/homebrew.png){width:420px,position:absolute,top:0px,left:0px,}
+
+::::::::::::::::::::
+![D&D](clipart/D&D.png){width:680px}
+
 # Honest Jobs for Wayward Youths
 
+{{footnote
 A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](https://www.escapism.fi/praest76)
+}}
 
-**Warning:**
+\page
 
-*Dungeon Masters/Refereers only. Don't read this is you are a player as it will spoil any sense of discovery.*
+{{artist,bottom:50px,left:70%
 
----
-![https://imgtree.co/direct/xoZ_iolZ.png](https://imgtree.co/direct/xoZ_iolZ.png)
-# Introduction
+##### A book of magic spells open on a table, fantasy art style, ethereal atmosphere, magical elements
 
-This is a campaign designed to introduce new players, particularly kids, to Dungeons & Dragons. For new players the basic rules are free on [D&D Beyond](https://www.dndbeyond.com/sources/dnd/br-2024) and are more than enough to run starter campaigns.
+[FLUX.2 Klein 9B.](https://pixlr.com/community/6b1fa1cbaeb548bfc2c11c7d)
+}}
 
-HJfWY is based in the city of Neverwinter in the Forgotten Realms but could be any large fantasy city in any realm. 
 
-The game can be run as a traditional pencil and paper tabletop game or using one of the popular Virtual Table Tops as a more modern interactive game.
+{{imageMaskEdge5,--offset:-300px,--rotation:180
+![Wayward Youths](Illustrations/book.png){width:100%,top:-180px,left:0px}
+}}
 
----
-# Characters
+{{wide
+<div style="height: 260px">
 
-## Player Characters
+</div>
+}}
 
-I wanted to create a D&D game for kids, where they play kids. Rules would be simplified and classes would be removed, the idea being that expecting a child to chose their path in life when they haven't yet lived in a fantasy world is a bit harsh. Playing as kids will help them identify what kind of role they want to play so they can choose a class at level 1.
+{{toc,wide
 
-  * Characters start at level 0 (children). No classes. Roll 3d6 for each stat and discard the lowest. On ascending to lvl 1 (adulthood) they will roll 6d6 and spread the result over their stats to build their chosen class.
-  * All children have 1d4 hit dice.
-  * This may be adjusted depending on the species.
-  * Stats could also be adjusted based on age: Infants and toddlers will have blanket stats of 3 across the board, aged 2-5 1d6 for each stats (2d6 and discard lowest), aged 6-12 2d6 (3d6 and discard the lowest, anything above 12 is counted as an adult. It's a harsh world.
+# Contents
 
-DMDave had some alternative thoughts on creating stats for children in D&D 5e [here](https://dmdave.com/stat-anything-children/). This includes set stats for children as a species.
+}}
 
-[Here](https://www.dndbeyond.com/forums/d-d-beyond-general/general-discussion/7729-children-stats) is a discussion on child stats from the D&D Beyond forums.
+\page
+{{pageNumber,auto}}
+{{footnote Introduction}}
 
-Creating custom races on D&D Beyond is restrictive but possible, such as a Human variant called Human Child. You can set reductions on ability scores. When the child becomes an adult you can change race to Human.
+{{imageMaskEdge7,--offset:-200px,--rotation:180
+![Street Kids](Illustrations/Streetkids.jpg){width:100%,position:absolute,top:0px,right:0px}
+}}
 
-A custom racial variant would be required for every race that may possibly be used in your game, however you can then customise child aspects for each race.
+{{wide
+<div style="height: 380px">
 
-### Example Character Sheet
+</div>
+}}
 
-Notice there are no levels or classes and STR, DEX, INT and WIS are reduced from adult characters.
+{{wide
+[![D&D Beyond Basic](clipart/D&D%20Beyond%20Basic%20Rules%20Cover.jpg){width:200px,margin:30px,wrapLeft,transform:scaleX(1)rotate(10deg)}](https://www.dndbeyond.com/sources/dnd/br-2024)
+![Introduction](./Introduction.md){HEADING_OFFSET=1}
+}}
+\page
+{{pageNumber,auto}}
+{{footnote Player Characters}}
 
-|                     | Basic  |  Bonus |
-|---------------------|---|---|
-|   **Player name**   | Peter  |   |
-|   **Character name**| Trench  |   |
-|   **Species**       | Human  |   |
-|                     |   |   |
-|   **STR**           | 8  | -1  |
-|   **DEX**           | 16  | +3  |
-|   **CON**           | 9  | -1  |
-|   **WIS**           | 4  | -2  |
-|   **INT**           | 6  | -3  |
-|   **CHA**           | 16  | +3  |
+{{imageMaskEdge2,--offset:-300px,--rotation:180
+![Adventurers](Illustrations/adventurers.jpg){width:100%,position:absolute,top:-60px,right:0px}
+}}
 
-## Non-player Characters
+{{wide
+<div style="height: 260px">
 
-![Sal Frumburger](Characters/Sal%20Frumburger-128.jpg)
-### Sal Frumburger
-Retired adventurer and owner of the Frumburger Tavern
+</div>
+}}
 
-![Murre Frumburger](Characters/Murre%20Frumburger-128.jpg)
-### Murre Frumburger
-Retired adventurer and cook at the Frumburger Tavern
+![Player Characters](./Player_Characters.md){HEADING_OFFSET=1}
 
-![Grutto](Characters/Gilmar%20Grutto-128.jpg)
-### Gilmar Grutto
-Retired adventurer and leader of the Kobolds
+{{imageMaskCorner9,--offsetX:480px,--offsetY:-320px,--rotation:0
+![Character Sheet](./handouts/Character_Sheet.png){width:680px,position:absolute,bottom:-20px,right:-160px,margin-left:3cm,wrapRight,transform:scaleX(1)rotate(340deg)}
+}}
 
-![Prannish Spek](Characters/Prannish%20Spek-128.jpg)
-### Pranish Spek
-Retired adventurer and sterreotypical absent minded wizard.
+\page
+{{pageNumber,auto}}
+{{footnote Non-Player Characters}}
 
----
-## The Frumburger Tavern
-> You've been living at the tavern for as long as you remember. Adopted by Sal Frumburger after your parents were killed when you were only little when an elephant sat on them during a circus performance. Now you are old enough, you help out in the inn but Sal hopes that you will decide what you want to do soon and go out and seek your fortune.
+{{imageMaskEdge5,--offset:-300px,--rotation:180
+![Adventurers](Illustrations/npcs.png){width:100%,top:-200px,right:0px}
+}}
 
-Protagonist/s are still children.
+{{wide
+<div style="height: 270px">
 
-#### Purpose
-Get the players to do some simple jobs and try various class roles before deciding on a class.
+</div>
+}}
 
-#### Outcomes
-This should encourage the players to seek fortune and employment, leading to The Lost Mines of Phandelver.
+![NPCs](NPCs.md){HEADING_OFFSET=1}
 
-#### Location Info
-It's a Tavern in Neverwinter.
+\page
+{{pageNumber,auto}}
+{{footnote Non-Player Characters}}
 
-#### Activities and Interactions
-Sal will give a few simple jobs. Fetch quests. Strength and Stamina tests. Maybe some inteligence tests.
+{{imageMaskCorner1,--offsetX:320px,--offsetY:-430px,--rotation:300
+![Sal](Characters/Sal%20Frumburger%20screenshot.png){width:480px,position:absolute,bottom:-60px,right:-80px,transform:scaleX(1)rotate(350deg)}
+}}
 
-An old wizard gives a fetch quest.
-Don't go into the sewers. Even though there may be adventure to be had.
+![Sal Frumburger](./Characters/sal_frumburger.md){HEADING_OFFSET=1}
+}}
+{{artist,bottom:150px,right:230px
+#### Sal Frumburger  
+&emsp;&emsp; by PRAEst76 on  
+&emsp;&emsp;&emsp;&emsp;&emsp; [Heroforge](https://www.heroforge.com/load_config%3D538542762/)
+}}
 
-#### Menu
-- Burgers 5sp
-- Chips 4sp
-- Pie 20sp
-- Firey Berry juice 5gp
+\page
+{{pageNumber,auto}}
+{{footnote Non-Player Characters}}
 
----
-# Quests
+{{imageMaskCorner5,--offsetX:360px,--offsetY:-470px,--rotation:250
+![Sal](Characters/Murre%20Frumburger%20screenshot.png){width:480px,position:absolute,bottom:-60px,right:-80px,transform:scaleX(1)rotate(350deg)}
+}}
 
-- Serving Suggestions
-- Roll up the Barrel 
-- The Lost Wand
-- Up on the roof
-- Silly Woman
-- [Hop to It](#hop-to-it)
-- [**The Kobolds**](The%20Kobolds/The%20Kobolds.md)
+![Murre Frumburger](./Characters/murre_frumburger.md){HEADING_OFFSET=1}
 
----
-### Serving Suggestion
+{{artist,bottom:160px,right:180px
+#### Murre Frumburger  
+&emsp;&emsp; by PRAEst76 on  
+&emsp;&emsp;&emsp;&emsp;&emsp; [Heroforge](https://www.heroforge.com/load_config%3D538542762/)
+}}
 
-It's a busy night at the tavern and the kids need to help out by taking and returning orders.
+\page
+{{pageNumber,auto}}
+{{footnote Non-Player Characters}}
 
-### Roll up the Barrel
+{{imageMaskCorner1,--offsetX:320px,--offsetY:-450px,--rotation:350
+![Gilmar Grutto](Characters/Gilmar%20screenshot.png){width:480px,position:absolute,bottom:-60px,right:-80px,transform:scaleX(1)rotate(350deg)}
+}}
 
-Mead has run out. The kids need to fetch a new barrel from the cellar.
+![Gilmar Grutto](./Characters/Gilmar_Grutto.md){HEADING_OFFSET=1}
 
-### The Lost Wand
+{{artist,bottom:360px,right:30px
+#### Gilmar Grutto  
+&emsp; by PRAEst76 on  
+&emsp;&emsp;&emsp;&emsp; [Heroforge](https://www.heroforge.com/load_config%3D538542762/)
+}}
 
-Pranish dropped his wand in an alley behind the tavern
+\page
+{{pageNumber,auto}}
+{{footnote Non-Player Characters}}
 
-### Up on the Roof
+{{imageMaskCorner1,--offsetX:320px,--offsetY:-450px,--rotation:300
+![Pranish Spek](Characters/Pranish%20Spek%20screenshot.png){width:480px,position:absolute,bottom:-60px,right:-80px,transform:scaleX(1)rotate(350deg)}
+}}
 
-A little girl is trapped on the church roof.
+![Pranish Spek](./Characters/Pranish_Spek.md){HEADING_OFFSET=1}
 
-### Silly Woman
+{{artist,bottom:360px,right:20px
+#### Pranish Spek  
+&emsp; by PRAEst76 on  
+&emsp; &emsp; &emsp; [Heroforge](https://www.heroforge.com/load_config%3D538652049/)
+}}
 
-An impatient husband needs the kids to go to a lady's house to tell her to hurry up.
+\page
+{{pageNumber,auto}}
+{{footnote Non-Player Characters}}
 
-### Hop to It
+{{imageMaskCorner1,--offsetX:320px,--offsetY:-450px,--rotation:300
+![Dug Ermine](Characters/Dug%20Ermine%20screenshot.png){width:480px,position:absolute,bottom:-60px,right:-40px,transform:scaleX(1)rotate(350deg)}
+}}
 
-#### Challenge
+![Dug Ermine](./Characters/Dug_Ermine.md){HEADING_OFFSET=1}
 
-Margery Oram has lost her bunnies she was taking to the bunny show. 
+{{artist,bottom:360px,right:20px
+#### Dug Ermine  
+&emsp; by PRAEst76 on  
+&emsp; &emsp; &emsp; [Heroforge](https://www.heroforge.com/load_config%3D538659851/)
+}}
 
-#### Solution
+\page
+{{pageNumber,auto}}
+{{footnote Non-Player Characters}}
 
-Need to find them. They could be anywhere in the market place. 
+{{imageMaskCorner1,--offsetX:320px,--offsetY:-450px,--rotation:300
+![Ankrot Draumm](Characters/Ankrot%20screenshot.png){width:480px,position:absolute,bottom:-60px,right:-80px,transform:scaleX(1)rotate(350deg)}
+}}
 
-They like sweet leaf. A trader might have some. 
+![Ankrot Draumm](./Characters/Ankrot_Draumm.md){HEADING_OFFSET=1}
 
-A man says his dog is good at finding rabbits, if the players choose to go down this route the dog will chase the rabbits into darker corners before getting it's head stuck in a hole. Players will need to find some grease to work the dog free and give it a bone to keep it busy.
+{{artist,bottom:360px,right:20px
+#### Ankrot Draumm  
+&emsp; by PRAEst76 on  
+&emsp; &emsp; &emsp; [Heroforge](https://www.heroforge.com/load_config%3D538541091)
+}}
 
----
-## The Kobolds
+\page
+{{pageNumber,auto}}
+{{footnote The Game World}}
 
-These adventures are meant to be played as part of the larger [Honest Jobs for Wayward Youths](../Honest%20Jobs%20for%20Wayward%20Youths/Honest%20Jobs%20for%20Wayward%20Youths.md) campaign and is geared towards new players aged between 6-9. Players are expected to play child characters with whom they will learn and explore, and the contents of the adventures are mainly puzzle solving and role-playing with minimal and/or avoidable non-lethal combat.
+{{imageMaskEdge7,--offset:-300px,--rotation:180
+![Adventurers](Maps/neverwinter.jpg){width:140%,position:absolute,top:-250px,right:-80px,transform:scaleX(1)rotate(340deg)}
+}}
 
-*The Kobolds*, rather than being a group of scrawny dog-faced lizards, is actually a club for the orphans raised by Tavern owners and former adventurers, Sal and Murre Frumburger, that has been run for many years by their friend Gilmar Grutto where he teaches them survival skills and moral lessons.
+{{wide
+<div style="height: 260px">
 
-#### Pranish's Dungeons
+</div>
+}}
 
-While Gilmar will lead or send the Kobolds into strange lost dungeons, they are in fact travelling through a disguised portal into a forgotten magical maze that  Gilmar and his friends discovered many years ago. It is enchanted by old magics that the aged conjurer Pranish Spek has been studying for many years. He has learned how to reconfigure the layout of the dungeon to his requirements. His unseen servants then set up any required items or props before Gilmar opens the secret portal in a new location and sends The Kobold Club down on another trial.
+# The Game World
 
-The dungeons are randomised using the [One Page Dungeon Generator](https://watabou.github.io/one-page-dungeon) from Watabou's [Procgen Arcana](https://watabou.github.io/), then customised.
+This campaign was designed around the city of Neverwinter on the Sword Coast in the Forgotten Realms world of Faerun, but could easily be any fantasy city in any game world and would require only minor customization.
 
-All dungeons have an entrance and exit and can be played as a complete adventure, otherwise the exit can be removed/sealed.
+[![The Sword Coast](./Maps/Sword_Coast_Map_thumb.jpg)](Maps/Sword_Coast_Map.jpg){width:100%,margin-top:10px,wrapRight}
 
----
-### The Ancient Crypt
+\column
 
-Gilmar wants the Kobolds to decend into the dungeon to find the resting place of Gord Hamden and then return to them with his crest as proof.
+## [The Frumburger Tavern](#the-frumburger-tavern)
 
-![ancient_crypt](randomdungeons/ancient_temple.png)
+Minim nisi irure consequat tempor id sunt tempor. Ipsum cupidatat reprehenderit incididunt sit adipisicing. Deserunt sint nisi et qui amet commodo enim nulla veniam aliquip dolor sunt veniam. Aute minim voluptate duis ut commodo in laboris anim quis. Elit tempor enim Lorem magna non aliquip elit duis ipsum enim occaecat dolor laboris magna.
 
-> For a thousand years the Ancient Crypt of Leri was considered lost until it was discovered recently, buried beneath this very building. No-one has set foot in it's corridors until now. It is believed that the legendary warrior Gord is entombed within. I want you to find his crypt and retrieve his crest and bring it back to me as proof. The mausoleum of Leri is also home to a highly valued species of berries, that I've called Leri berries. I wish you to bring me five of these. They may have magical properties.
+## [The Kobold's Clubhouse](#the-kobold-clubhouse)
 
-1. A huge iron gate is to the south. It is locked with a key that has been taken by the giant rat in room 5. To the west is a portcullis, the switch is hidden on the north wall behind some roots. As soon as the portcullis is opened a swarm of rats will scurry down the corridor.
-2. Roof is cracked letting light through. The Leri berries grown in a few vines along the wall.  Characters can pick up to 20. They are hot to the touch. Players can cut the berries off into the pot from room 4 so they don't get burned. The crest of Gord and 15gp are in his tomb.
-3. Another tomb is in here. It is broken. Hidden in the cobwebs is a swarm of insects that will attack if disturbed. There is a pot in the corner with dried berries in the bottom and a blue stone.
-4. Door is locked. There are three holes on the wall next to it that look like something should go inside them. There is a chest inside containing 40 gp and a cloak of elvenkind. It is locked. A skeleton in fire but rotting clothes sits in the throne opposite holding the key for the chest. It's just a skeleton and won't do anything if the players take the key.
-5. This appears to be a ritual chamber. There is a stone table in the middle of the room. From a crack in the wall a giant rat will appear when the heroes enter the room. The rats nest contains the a pair of boots (boots of stealth), a green stone, a scroll of identify and the key for the iron door in room 1. Eastern door is broken and won't open and the southern door has collapsed.
-6. Gargoyle statue next to locked door. Mouth is open. Door will open if the gargoyle is fed the berries. On a table is a bag of gems worth 15gp and a green stone. There are stairs leading down, but they are blocked by fallen rubble.
-7. On a plinth in this hidden room is a statue worth 25gp. If the heroes lift the statue it will cause the door to lock. Next to the door is a loose rock that reveals a small hole that can be found with a search. It is big enough to put a hand into. Pulling a leaver inside will open the door.
-8. Writing on the wall reads: The Guardian of Stone consumes nature's fire. A giant centipede is hiding in the rubble in the top-right corner and will  attack the players if disturbed. The rubble contains a small carved horse worth 10gp.
+Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco consequat officia. Esse cupidatat eiusmod mollit eiusmod nostrud officia et ea occaecat. Non ut minim anim cillum sit. Elit ut ut adipisicing et.
 
-[Original random One Page Dungeon seed](https://watabou.github.io/one-page-dungeon/?seed=265036584&tags=temple,ordered,crumbling,secret,flat,no%20backdoor,dangerous,medium,compact,tomb,multi-level,cramped&name=Ancient%20Temple)
+\page
+{{pageNumber,auto}}
+{{footnote The Game World}}
 
----
+{{imageMaskEdge7,--offset:-320px,--rotation:180
+![Adventurers](Illustrations/frumburger_tavern.png){width:100%,position:absolute,top:-200px,right:0px}
+}}
 
-#### Giant Centipede 
-_Small beast, unaligned_
+{{wide
+<div style="height: 260px">
 
-**Armor Class** 13 (natural armor)    
-**Hit Points** 4 (1d6 + 1)    
-**Speed** 30 ft., climb 30 ft. 
+</div>
+}}
 
-| STR     | DEX     | CON     | INT     | WIS     | CHA     |
-|---------|---------|---------|---------|---------|---------|
-| 5 (−3)  | 14 (+2) | 12 (+1) | 1 (−5)  | 7 (−2)  | 3 (−4)  |  
+![The Frumburger Tavern](./locations/the_frumburger_tavern.md){HEADING_OFFSET=1}
+\column
+:::
+{{note
+![Tavern Menu](./handouts/tavern_menu.md){HEADING_OFFSET=1}
+}}
 
-**Senses** blindsight 30 ft., passive Perception 8    
-**Languages** --    
-**Challenge** 1/4 (50 XP) 
+\page
+{{pageNumber,auto}}
+{{footnote The Game World}}
 
-### Actions    
-**Bite.** _Melee Weapon Attack:_ +4 to hit, reach 5 ft., one creature. _Hit:_ 4 (1d4 + 2) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or take 10 (3d6) poison damage. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way. 
+{{imageMaskEdge7,--offset:-300px,--rotation:180
+![Adventurers](Illustrations/the_kobold_clubhouse.png){width:140%,position:absolute,top:-400px,right:0px}
+}}
 
----
-### The Lair of Bithia
+{{wide
+<div style="height: 280px">
 
-Bithia is a giant spider that has been sending her children out to terrorise the city at night. The Kobolds need to investigate and stop her if possible.
+</div>
+}}
 
-![lair_of_biri](randomdungeons/lair_of_biri.png)
+![The Kobold Clubhouse](locations/the_kobold_clubhouse.md){HEADING_OFFSET=1}
 
-*The lair of Bithia is situated high in the Helltooth mountains. These days it is overrun with spiders. It is said that the lair is rich with ancient books. I want you to bring me one.*
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
 
-1. A lavishly decorated wooden door to the west.
-2. Key to the door in room 1. Doors to the north and west blocked by falling rubble.
-3. An old armoury. Spiders are hiding here. Corridor to the south is flooded.
-4. Bithia is here.
-5. A Statue underneath which is a magical sword.
-6. Secret room.
-7. Secret room.
+{{imageMaskEdge2,--offset:-300px,--rotation:180
+![Quest Board](Illustrations/quests.png){width:160%,position:absolute,top:-340px,right:-260px}
+}}
 
----
+{{wide
+<div style="height: 260px">
 
-#### Bithia (Giant Spider)
-_Large beast, unaligned_
+</div>
+}}
 
-**Armor Class** 14 (natural armor)    
-**Hit Points** 26 (4d10 + 4)    
-**Speed** 30 ft., climb 30 ft. 
+![Quests](./Quests.md){HEADING_OFFSET=1}
 
-| STR     | DEX     | CON     | INT     | WIS     | CHA     |
-|---------|---------|---------|---------|---------|---------|
-| 14 (+2) | 16 (+3) | 12 (+1) | 2 (−4)  | 11 (+0) | 4 (−3)  |  
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
 
-**Skills** Stealth +7    
-**Senses** blindsight 10 ft., darkvision 60 ft., passive Perception 10    
-**Languages** --    
-**Challenge** 1 (200 XP)   
+{{imageMaskEdge2,--offset:-300px,--rotation:180
+![Serving Suggestion](Illustrations/tavern-thumb.png){width:100%,position:absolute,top:-180px,right:0px}
+}}
 
-**Spider Climb.** The spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.    
-**Web Sense.** While in contact with a web, the spider knows the exact location of any other creature in contact with the same web.   
-**Web Walker.** The spider ignores movement restrictions caused by webbing. 
+{{wide
+<div style="height: 260px">
 
-### Actions    
-**Bite.** _Melee Weapon Attack:_ +5 to hit, reach 5 ft., one creature. _Hit:_ 7 (1d8 + 3) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 9 (2d8) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.    
-**Web (Recharge 5–6).** _Ranged Weapon Attack:_ +5 to hit, range 30/60 ft., one creature. _Hit:_ The target is restrained by webbing. As an action, the restrained target can make a DC 12 Strength check, bursting the webbing on a success. The webbing can also be attacked and destroyed (AC 10; hp 5; vulnerability to fire damage; immunity to bludgeoning, poison, and psychic damage). 
+</div>
+}}
 
-### Description
-To snare its prey, a giant spider spins elaborate webs or shoots sticky strands of webbing from its abdomen. Giant spiders are most commonly found underground, making their lairs on ceilings or in dark, web-filled crevices. Such lairs are often festooned with web cocoons holding past victims. 
+![Serving Suggestion](./Quests/Serving_Suggestion.md){HEADING_OFFSET=1}
 
-[Original random One Page Dungeon seed](https://watabou.github.io/one-page-dungeon/?seed=1459830918&tags=chaotic,square,winding,multi-level,medium,crumbling,no backdoor,deep,dangerous,secret,treasure)
+{{descriptive
+![Serving Suggestion](./Quests/Serving_Suggestion_Orders.md){HEADING_OFFSET=1}
+}}
 
----
-### Deathwind Caves
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
 
-![Deathwind Caves](randomdungeons/deathwind_caves.png)
+{{imageMaskEdge6,--offset:-300px,--rotation:180
+![barrel](Illustrations/roll_up_the_barrel-thumb.png){width:100%,top:-200px,left:0px}
+}}
 
-Deep under the ground something lies in wait in Deathwind Caves.
+{{wide
+<div style="height: 260px">
 
-1. Entrance
-2. 
+</div>
+}}
 
+![barrel](./Quests/Roll_Up_The_Barrel.md){HEADING_OFFSET=1}
 
----
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
 
-# Resources
+{{imageMaskEdge3,--offset:-300px,--rotation:180
+![Wand](Illustrations/the_lost_wand.png){width:120%,top:-120px,right:-60px,transform:scaleX(1)rotate(340deg)}
+}}
 
-Various resources used or recommended in the creation of this document.
+{{wide
+<div style="height: 260px">
 
-## General
+</div>
+}}
 
-- [D&D Beyond](http://www.dndbeyond.com) - The main D&D website.
-- [The Homebrewery](https://homebrewery.naturalcrit.com/) - Format MarkDown as official-style D&D documents. 
-- [Dungeons & Markdown](https://dungeonsandmarkdown.spjak.com/) - A Visual Studio Code extension based on Homebrewery. [VS Market link](https://marketplace.visualstudio.com/items?itemName=SpjakSoftware.dungeonsandmarkdown).
-- [5thSRD](https://github.com/vitusventure/5thSRD/tree/master) - the D&D 5th Edition SRD rules in Markdown format.
+![The Lost Wand](./Quests/The_Lost_Wand.md){HEADING_OFFSET=1}
 
-## Map Making
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
 
-- [Dungeon Scrawl](https://www.dungeonscrawl.com/) - Tool for generating and layering maps, as well as a resource for free player-made maps.
-- [Watabou's Procgen Arcana](https://watabou.github.io/) - Random maps
-- [Donjon](https://donjon.bin.sh/) - Various random generators.
+{{imageMaskEdge3,--offset:-300px,--rotation:180
+![Food Delivery](Illustrations/fooddelivery-480.png){width:120%,top:-190px,right:-60px,transform:scaleX(1)rotate(0deg)}
+}}
 
-## Virtual Table Tops (VTTs)
+{{wide
+<div style="height: 260px">
 
-- [D&D Maps](https://www.dndbeyond.com/games)
-- [Roll20](https://roll20.net/welcome)
-- [Alchemy RPG](https://alchemyrpg.com/)
+</div>
+}}
 
----
-[Honest Jobs for Wayward Youths](Honest%20Jobs%20for%20Wayward%20Youths.md) - v0.8 (2026.12.12)
+![Food Delivery](./Quests/Food_Delivery.md){HEADING_OFFSET=1}
+
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
+
+{{imageMaskEdge3,--offset:-300px,--rotation:180
+![roof](Illustrations/up_on_the_roof.png){width:100%,position:absolute,top:-100px,right:0px}
+}}
+
+{{wide
+<div style="height: 260px">
+
+</div>
+}}
+
+![Up on the Roof](./Quests/Up_on_the_Roof.md){HEADING_OFFSET=1}
+
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
+
+{{imageMaskEdge1,--offset:-300px,--rotation:180
+![woman](Illustrations/sillywoman-480.png){width:100%,position:absolute,top:-100px,right:0px}
+}}
+
+{{wide
+<div style="height: 260px">
+
+</div>
+}}
+
+![Silly Woman](./Quests/Silly_Woman.md){HEADING_OFFSET=1}
+
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
+
+{{imageMaskEdge8,--offset:-300px,--rotation:180
+![hop](Illustrations/rabbit-480.png){width:100%,position:absolute,top:-200px,right:0px}
+}}
+
+{{wide
+<div style="height: 260px">
+
+</div>
+}}
+
+![Hop To It](./Quests/Hop_To_It.md){HEADING_OFFSET=1}
+
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
+
+{{imageMaskEdge7,--offset:-300px,--rotation:180
+![missing](Illustrations/potions-480.png){width:100%,position:absolute,top:-120px,right:0px}
+}}
+
+{{wide
+<div style="height: 260px">
+
+</div>
+}}
+
+![The Missing Ingredient](./Quests/The_Missing_Ingredient.md){HEADING_OFFSET=1}
+
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
+
+{{imageMaskEdge1,--offset:-300px,--rotation:180
+![delivery](Illustrations/delivery-480.jpg){width:100%,position:absolute,top:0px,right:0px}
+}}
+
+{{wide
+<div style="height: 260px">
+
+</div>
+}}
+
+![The Very Bad Delivery](./Quests/Bad_Delivery.md){HEADING_OFFSET=1}
+
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
+
+{{imageMaskEdge3,--offset:-300px,--rotation:180
+![rat](Illustrations/rat.png){width:120%,position:absolute,top:-60px,right:-150px}
+}}
+
+{{wide
+<div style="height: 300px">
+
+</div>
+}}
+
+![Ratted Out](./Quests/Rat_in_the_Kitchen.md){HEADING_OFFSET=1}
+
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
+
+{{imageMaskEdge5,--offset:-300px,--rotation:180
+![clock](Illustrations/clock.jpg){width:100%,position:absolute,top:-420px,right:0px}
+}}
+
+{{wide
+<div style="height: 260px">
+
+</div>
+}}
+
+![The Broken Clock](./Quests/The_Broken_Clock.md){HEADING_OFFSET=1}
+
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
+
+{{imageMaskEdge1,--offset:-300px,--rotation:180
+![mysterious](Illustrations/stranger.png){width:100%,position:absolute,top:-100px,right:0px}
+}}
+
+{{wide
+<div style="height: 260px">
+
+</div>
+}}
+
+![Mystery Customer](./Quests/Mystery_Customer.md){HEADING_OFFSET=1}
+
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
+
+{{imageMaskEdge7,--offset:-300px,--rotation:180
+![sewers](Illustrations/sewers.png){width:120%,position:absolute,top:-240px,right:-40px,transform:scaleX(1)rotate(10deg)}
+}}
+
+{{wide
+<div style="height: 260px">
+
+</div>
+}}
+
+![The Sewers](./Quests/The_Sewers.md){HEADING_OFFSET=1}
+
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
+
+{{imageMaskEdge8,--offset:-200px,--rotation:180
+![The Kobolds](Illustrations/thekobolds-thumb.png){width:100%,position:absolute,top:-120px,right:0px}
+}}
+
+{{wide
+<div style="height: 340px">
+
+</div>
+}}
+
+![The Kobolds](./Quests/The_Kobolds.md){HEADING_OFFSET=1}
+
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
+
+{{imageMaskEdge8,--offset:-200px,--rotation:180
+![Random dungeons](Illustrations/randomdungeons-thumb.png){width:100%,position:absolute,top:-120px,right:0px}
+}}
+
+{{wide
+<div style="height: 340px">
+
+</div>
+}}
+
+![Pranish's Dungeons](./randomdungeons.md){HEADING_OFFSET=1}
+
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
+
+{{imageMaskEdge7,--offset:-300px,--rotation:180
+![The Ancient Crypt](Illustrations/the_ancient_crypt.png){width:816px,position:absolute,top:-160px,right:0px}
+}}
+
+{{wide
+<div style="height: 280px">
+
+</div>
+}}
+
+![The Ancient Crypt](./randomdungeons/The_Ancient_Crypt.md){HEADING_OFFSET=1}
+
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
+
+{{imageMaskEdge7,--offset:-300px,--rotation:180
+![The Lair of Bithia](Illustrations/lair_of_bithia.png){width:800px,top:-260px,right:0px,margin-top:10px,wrapLeft}
+}}
+
+{{wide
+<div style="height: 280px">
+
+</div>
+}}
+
+![The Lair of Bithia](./randomdungeons/The_Lair_of_Bithia.md){HEADING_OFFSET=1}
+
+\page
+{{pageNumber,auto}}
+{{footnote Quests}}
+
+{{imageMaskEdge8,--offset:-300px,--rotation:180
+![Deathwind Caves](Illustrations/deathwind_caves.png){width:100%,position:absolute,top:-260px,right:0px}
+}}
+
+{{wide
+<div style="height: 280px">
+
+</div>
+}}
+
+![Deathwind Caves](./randomdungeons/Deathwind_Caves.md){HEADING_OFFSET=1}
+
+\page
+{{pageNumber,auto}}
+{{footnote Resources}}
+
+{{imageMaskEdge8,--offset:-320px,--rotation:180
+![Library](Illustrations/library.png){width:100%,position:absolute,top:-240px,right:0px}
+}}
+
+{{wide
+<div style="height: 280px">
+
+</div>
+}}
+
+![Resources](./Resources.md){HEADING_OFFSET=1}
+
+\page
+{{backCover}}
+
+# Honest Jobs for Wayward Youths
+
+Enter a world of wonder and danger, where you can find allies and enemies among the various races and factions that inhabit it. You can choose to join or oppose any of them, or forge your own path. The game world is alive and responsive to your actions.
+:
+Dive into a world of epic fantasy and adventure, where you can explore ancient civilizations, dark dungeons, and hidden secrets. Along the way, you’ll meet colorful characters, collect powerful items, and learn new skills. The more you play, the more you’ll discover.
+:
+Join a band of brave adventurers and set out to explore the unknown lands beyond the horizon. Along the way, you’ll face perilous challenges, make new friends and enemies, and uncover a plot that threatens to destroy everything you hold dear. The fate of the world rests in your hands.
+___
+
+For use with any fantasy roleplaying ruleset. Play the best game of your life!
+
+{{artist,top:90px,right:30px
+
+##### Kids running away in a medieval city
+
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b2007615534964752d94360)
+}}
+![Running Away](Illustrations/runningaway.png){position:absolute,bottom:0,right:-380px,height:100%}
+
+{{logo
+![](https://homebrewery.naturalcrit.com/assets/naturalCritLogoWhite.svg)
+
+Homebrewery.Naturalcrit.com
+}}

@@ -1,0 +1,13 @@
+    ```metadata
+    title: PRAEst76 Style
+    description: 'This is a theme file'
+    tags:
+    - meta:Theme
+    systems:
+    - 5e
+    renderer: V3
+    theme: 5ePHB
+    ```
+
+    ```css
+    /* A lot of CSS here */
