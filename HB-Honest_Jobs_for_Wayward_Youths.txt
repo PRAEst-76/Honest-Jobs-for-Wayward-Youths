@@ -1,60 +1,22 @@
-```metadata
-title: Honest Jobs for Wayward Youths
-description: A Dungeons & Dragons 5e campaign for young players
-tags:
-  - system:D&D 5e
-renderer: V3
-theme: 5ePHB
-snippets:
-  - name: brew_snippets
-    subsnippets:
-      - name: example snippet
-        gen: >-
-
-          The text between `\snippet title` lines will become a snippet of name
-          `title` as this example provides.
-
-
-          This snippet is accessible in the brew tab, and will be inherited if
-          the brew is used as a theme.
-bleedSize:
-  top: .125in
-  bottom: .125in
-  inner: .125in
-  outer: .125in
-safetySpace:
-  top: .25in
-  bottom: .25in
-  outer: .25in
-  inner: .5in
-trimSize:
-  width: 8.5in
-  height: 11in
-columns: '2'
-columnGutter: .125in
-license: None
-legalAuthors: ''
-
-```
-```css
-
-
-```
-
 {{frontCover}}
 
-{{imageMaskEdge2,--offset:10%,--rotation:180
-![Wayward Youths](Illustrations/waywardyouth.jpg){width:800px,position:absolute,top:0px}
+{{imageMaskEdge6,--offset:10%,--rotation:180
+![Wayward Youths](https://github.com/PRAEst-76/Honest-Jobs-for-Wayward-Youths/blob/main/Illustrations/waywardyouth.jpg?raw=true){width:100%,position:absolute,top:0px}
 }}
 
-{{artist,top:30px,left:70%
-*"Street urchins in a high-fantasy city, fantasy art style, ethereal atmosphere, magical elements"*
-[FLUX.2 Klein 9B.](https://pixlr.com/community/6b1ed021a44f3a6065dc9987)
+{{artist,top:560px,left:85%,right:10px
+**AI Prompt:** *"Street urchins in a high-fantasy city, fantasy art style, ethereal atmosphere, magical elements"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1ed021a44f3a6065dc9987)
 }}
 
-![D&D](clipart/homebrew.png){width:420px,position:absolute,top:0px,left:0px,}
+![D&D](https://github.com/PRAEst-76/Honest-Jobs-for-Wayward-Youths/blob/main/clipart/homebrew.png?raw=true){width:420px,position:absolute,top:0px,left:0px,}
 
-::::::::::::::::::::
+{{wide
+<div style="height: 260px">
+
+</div>
+}}
+
 ![D&D](clipart/D&D.png){width:680px}
 
 # Honest Jobs for Wayward Youths
@@ -65,20 +27,18 @@ A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](h
 
 \page
 
-{{artist,bottom:50px,left:70%
+{{artist,top:300px,left:70%,right:10px
+**AI Prompt:** *"A book of magic spells open on a table, fantasy art style, ethereal atmosphere, magical elements"*
 
-##### A book of magic spells open on a table, fantasy art style, ethereal atmosphere, magical elements
-
-[FLUX.2 Klein 9B.](https://pixlr.com/community/6b1fa1cbaeb548bfc2c11c7d)
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1fa1cbaeb548bfc2c11c7d)
 }}
-
 
 {{imageMaskEdge5,--offset:-300px,--rotation:180
 ![Wayward Youths](Illustrations/book.png){width:100%,top:-180px,left:0px}
 }}
 
 {{wide
-<div style="height: 260px">
+<div style="height: 270px">
 
 </div>
 }}
@@ -87,24 +47,32 @@ A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](h
 
 # Contents
 
+<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
+
 }}
 
 \page
 {{pageNumber,auto}}
 {{footnote Introduction}}
 
-{{imageMaskEdge7,--offset:-200px,--rotation:180
-![Street Kids](Illustrations/Streetkids.jpg){width:100%,position:absolute,top:0px,right:0px}
+{{imageMaskEdge7,--offset:-300px,--rotation:180
+![Street Kids](Illustrations/Streetkids.png){width:100%,position:absolute,top:-160px,right:0px}
+}}
+
+{{artist,top:300px,left:70%,right:10px
+**Prompt** *"Street kids in a fantasy dungeon ready for action with no magic items, fantasy art style, ethereal atmosphere, magical elements"*
+
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1ed13961dc67a7b1f31aee)
 }}
 
 {{wide
-<div style="height: 380px">
+<div style="height: 260px">
 
 </div>
 }}
 
 {{wide
-[![D&D Beyond Basic](clipart/D&D%20Beyond%20Basic%20Rules%20Cover.jpg){width:200px,margin:30px,wrapLeft,transform:scaleX(1)rotate(10deg)}](https://www.dndbeyond.com/sources/dnd/br-2024)
+[![D&D Beyond Basic](clipart/D&D%20Beyond%20Basic%20Rules%20Cover.jpg){width:200px,margin-left:30px,margin-top:100px,wrapLeft,transform:scaleX(1)rotate(10deg)}](https://www.dndbeyond.com/sources/dnd/br-2024)
 ![Introduction](./Introduction.md){HEADING_OFFSET=1}
 }}
 \page
@@ -113,6 +81,11 @@ A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](h
 
 {{imageMaskEdge2,--offset:-300px,--rotation:180
 ![Adventurers](Illustrations/adventurers.jpg){width:100%,position:absolute,top:-60px,right:0px}
+}}
+
+{{artist,top:300px,left:70%,right:10px
+**Prompt** *"Fantasy adventurers talking in a dungeon, fantasy art style, ethereal atmosphere, magical elements"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1ed1d9cd03e5220256cc2d)
 }}
 
 {{wide
@@ -135,6 +108,11 @@ A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](h
 ![Adventurers](Illustrations/npcs.png){width:100%,top:-200px,right:0px}
 }}
 
+{{artist,top:300px,left:70%,right:10px
+**Prompt** *"People smiling in a tavern, fantasy art style, ethereal atmosphere, magical elements"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1fa9a2b27ca7f8669bd8e9)
+}}
+
 {{wide
 <div style="height: 270px">
 
@@ -152,11 +130,11 @@ A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](h
 }}
 
 ![Sal Frumburger](./Characters/sal_frumburger.md){HEADING_OFFSET=1}
-}}
-{{artist,bottom:150px,right:230px
-#### Sal Frumburger  
-&emsp;&emsp; by PRAEst76 on  
-&emsp;&emsp;&emsp;&emsp;&emsp; [Heroforge](https://www.heroforge.com/load_config%3D538542762/)
+
+{{artist,bottom:400px,left:60%
+**Sal Frumburger**  
+by PRAEst76 on  
+[Heroforge](https://www.heroforge.com/load_config%3D538542762/)
 }}
 
 \page
@@ -169,10 +147,10 @@ A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](h
 
 ![Murre Frumburger](./Characters/murre_frumburger.md){HEADING_OFFSET=1}
 
-{{artist,bottom:160px,right:180px
-#### Murre Frumburger  
-&emsp;&emsp; by PRAEst76 on  
-&emsp;&emsp;&emsp;&emsp;&emsp; [Heroforge](https://www.heroforge.com/load_config%3D538542762/)
+{{artist,bottom:400px,left:60%
+**Murre Frumburger**  
+by PRAEst76 on  
+[Heroforge](https://www.heroforge.com/load_config%3D538542762/)
 }}
 
 \page
@@ -185,10 +163,10 @@ A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](h
 
 ![Gilmar Grutto](./Characters/Gilmar_Grutto.md){HEADING_OFFSET=1}
 
-{{artist,bottom:360px,right:30px
-#### Gilmar Grutto  
-&emsp; by PRAEst76 on  
-&emsp;&emsp;&emsp;&emsp; [Heroforge](https://www.heroforge.com/load_config%3D538542762/)
+{{artist,bottom:400px,left:60%
+**Gilmar Grutto**  
+by PRAEst76 on  
+[Heroforge](https://www.heroforge.com/load_config%3D538542762/)
 }}
 
 \page
@@ -201,10 +179,10 @@ A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](h
 
 ![Pranish Spek](./Characters/Pranish_Spek.md){HEADING_OFFSET=1}
 
-{{artist,bottom:360px,right:20px
-#### Pranish Spek  
-&emsp; by PRAEst76 on  
-&emsp; &emsp; &emsp; [Heroforge](https://www.heroforge.com/load_config%3D538652049/)
+{{artist,bottom:400px,left:60%
+**Pranish Spek**  
+by PRAEst76 on  
+[Heroforge](https://www.heroforge.com/load_config%3D538652049/)
 }}
 
 \page
@@ -217,10 +195,10 @@ A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](h
 
 ![Dug Ermine](./Characters/Dug_Ermine.md){HEADING_OFFSET=1}
 
-{{artist,bottom:360px,right:20px
-#### Dug Ermine  
-&emsp; by PRAEst76 on  
-&emsp; &emsp; &emsp; [Heroforge](https://www.heroforge.com/load_config%3D538659851/)
+{{artist,bottom:400px,left:60%
+**Dug Ermine**  
+by PRAEst76 on  
+[Heroforge](https://www.heroforge.com/load_config%3D538659851/)
 }}
 
 \page
@@ -233,10 +211,10 @@ A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](h
 
 ![Ankrot Draumm](./Characters/Ankrot_Draumm.md){HEADING_OFFSET=1}
 
-{{artist,bottom:360px,right:20px
-#### Ankrot Draumm  
-&emsp; by PRAEst76 on  
-&emsp; &emsp; &emsp; [Heroforge](https://www.heroforge.com/load_config%3D538541091)
+{{artist,bottom:400px,left:60%
+**Ankrot Draumm**  
+by PRAEst76 on  
+[Heroforge](https://www.heroforge.com/load_config%3D538541091)
 }}
 
 \page
@@ -245,6 +223,13 @@ A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](h
 
 {{imageMaskEdge7,--offset:-300px,--rotation:180
 ![Adventurers](Maps/neverwinter.jpg){width:140%,position:absolute,top:-250px,right:-80px,transform:scaleX(1)rotate(340deg)}
+}}
+
+{{artist,top:320px,left:70%,right:10px
+
+**Map of Neverwinter**
+
+[Jared Blando](https://jaredblando.com/sword-coast-adventurers-guide/p/neverwinter-city-map)
 }}
 
 {{wide
@@ -258,6 +243,11 @@ A Dungeons & Dragons 5e campaign for young players by [PRAEst76 (Peter Adams)](h
 This campaign was designed around the city of Neverwinter on the Sword Coast in the Forgotten Realms world of Faerun, but could easily be any fantasy city in any game world and would require only minor customization.
 
 [![The Sword Coast](./Maps/Sword_Coast_Map_thumb.jpg)](Maps/Sword_Coast_Map.jpg){width:100%,margin-top:10px,wrapRight}
+
+{{artist,top:900px,left:15%
+**Sword Coast Map**  
+[Jared Blando](https://jaredblando.com/horde-of-the-dragon-queen/p/the-sword-coast-campaign-map)
+}}
 
 \column
 
@@ -275,6 +265,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 
 {{imageMaskEdge7,--offset:-320px,--rotation:180
 ![Adventurers](Illustrations/frumburger_tavern.png){width:100%,position:absolute,top:-200px,right:0px}
+}}
+
+{{artist,top:305px,left:70%,right:10px
+**Prompt** *"A medieval city tavern (Fantasy Art) (Warm tone)"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1f083ba44f3a6065e5dc5d)
 }}
 
 {{wide
@@ -298,6 +293,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 ![Adventurers](Illustrations/the_kobold_clubhouse.png){width:140%,position:absolute,top:-400px,right:0px}
 }}
 
+{{artist,top:320px,left:70%,right:10px
+**Prompt** *"A medieval city clubhouse (Fantasy Art) (Warm tone)"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1f092ca44f3a6065e604c0)
+}}
+
 {{wide
 <div style="height: 280px">
 
@@ -314,6 +314,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 ![Quest Board](Illustrations/quests.png){width:160%,position:absolute,top:-340px,right:-260px}
 }}
 
+{{artist,top:315px,left:70%,right:10px
+**Prompt** *"A wooden job board in the street outside a town hall, fantasy art style, ethereal atmosphere, magical elements"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1fafefacb76120a8e49849)
+}}
+
 {{wide
 <div style="height: 260px">
 
@@ -328,6 +333,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 
 {{imageMaskEdge2,--offset:-300px,--rotation:180
 ![Serving Suggestion](Illustrations/tavern-thumb.png){width:100%,position:absolute,top:-180px,right:0px}
+}}
+
+{{artist,top:300px,left:70%,right:10px
+**Prompt** *"a busy evening in a fantasy tavern, fantasy art style, ethereal atmosphere, magical elements"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1ef2eacd03e522025c5b1d)
 }}
 
 {{wide
@@ -350,6 +360,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 ![barrel](Illustrations/roll_up_the_barrel-thumb.png){width:100%,top:-200px,left:0px}
 }}
 
+{{artist,top:320px,left:70%,right:10px
+**AI Prompt:** *"A small dark medieval cellar with stacks of boxes, barrels, casks and racks of wine bottles. light is coming down from a ladder to the upper floor (Fantasy Art)"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1f185061dc67a7b1fe6e39)
+}}
+
 {{wide
 <div style="height: 260px">
 
@@ -364,6 +379,13 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 
 {{imageMaskEdge3,--offset:-300px,--rotation:180
 ![Wand](Illustrations/the_lost_wand.png){width:120%,top:-120px,right:-60px,transform:scaleX(1)rotate(340deg)}
+}}
+
+{{artist,top:50px,left:70%
+
+{{artist,top:320px,left:70%,right:10px
+**AI Prompt:** *"A magic wand lying in some hay. (Fantasy Art) (Close up)"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1f18aba7d7f216e25d6f2d)
 }}
 
 {{wide
@@ -382,6 +404,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 ![Food Delivery](Illustrations/fooddelivery-480.png){width:120%,top:-190px,right:-60px,transform:scaleX(1)rotate(0deg)}
 }}
 
+{{artist,top:320px,left:70%,right:10px
+**AI Prompt:** *"The front door of a medieval city house being opened slightly and a man peering nervously out as someone off-screen hands them a pot of food., fantasy art style, ethereal atmosphere, magical elements"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1ed507e90a1d702a600b86)
+}}
+
 {{wide
 <div style="height: 260px">
 
@@ -396,6 +423,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 
 {{imageMaskEdge3,--offset:-300px,--rotation:180
 ![roof](Illustrations/up_on_the_roof.png){width:100%,position:absolute,top:-100px,right:0px}
+}}
+
+{{artist,top:320px,left:70%,right:10px
+**AI Prompt:** *"A little girl trapped on the roof of a medieval city church (Fantasy Art)"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1f0996cd03e522025fd474)
 }}
 
 {{wide
@@ -414,6 +446,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 ![woman](Illustrations/sillywoman-480.png){width:100%,position:absolute,top:-100px,right:0px}
 }}
 
+{{artist,top:320px,left:70%,right:10px
+**AI Prompt:** *"The silhouette of a middle aged woman in the upstairs window of a fantasy townhouse , fantasy art style, ethereal atmosphere, magical elements"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1ed5b061dc67a7b1f3e115)
+}}
+
 {{wide
 <div style="height: 260px">
 
@@ -428,6 +465,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 
 {{imageMaskEdge8,--offset:-300px,--rotation:180
 ![hop](Illustrations/rabbit-480.png){width:100%,position:absolute,top:-200px,right:0px}
+}}
+
+{{artist,top:320px,left:70%,right:10px
+**AI Prompt:** *"A rabbit bolting through a medieval market-place towards a pile of barrels, fantasy art style, ethereal atmosphere, magical elements"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1ed6edcd03e5220257b2c5)
 }}
 
 {{wide
@@ -446,6 +488,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 ![missing](Illustrations/potions-480.png){width:100%,position:absolute,top:-120px,right:0px}
 }}
 
+{{artist,top:320px,left:70%,right:10px
+**AI Prompt:** *"Some potion bottles sitting on a wooden table, fantasy art style, ethereal atmosphere, magical elements"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1ed78693eaf3dcb159f66a)
+}}
+
 {{wide
 <div style="height: 260px">
 
@@ -460,6 +507,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 
 {{imageMaskEdge1,--offset:-300px,--rotation:180
 ![delivery](Illustrations/delivery-480.jpg){width:100%,position:absolute,top:0px,right:0px}
+}}
+
+{{artist,top:300px,left:70%,right:10px
+**From 'Absolom, City of Lost Omens'**
+by [Marco Paganessi](https://paizo.com/blog/tales-of-lost-omens-special-delivery)
 }}
 
 {{wide
@@ -478,6 +530,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 ![rat](Illustrations/rat.png){width:120%,position:absolute,top:-60px,right:-150px}
 }}
 
+{{artist,top:320px,left:70%,right:10px
+**AI Prompt:** *"A large rat in a medieval kitchen shelf, standing on its hind legs holding a rind of cheese and looking over it's shoulder. (Fantasy Art) (Close up)"*
+[FLUX.2 Klein 9B.](https://pixlr.com/community/6b1f19bd93eaf3dcb1644910)
+}}
+
 {{wide
 <div style="height: 300px">
 
@@ -492,6 +549,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 
 {{imageMaskEdge5,--offset:-300px,--rotation:180
 ![clock](Illustrations/clock.jpg){width:100%,position:absolute,top:-420px,right:0px}
+}}
+
+{{artist,top:310px,left:70%,right:10px
+**Unknown AI image**
+[Unknown](https://vocal.media/fiction/the-clockmaker-s-curse-m1mp80em4)
 }}
 
 {{wide
@@ -510,6 +572,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 ![mysterious](Illustrations/stranger.png){width:100%,position:absolute,top:-100px,right:0px}
 }}
 
+{{artist,top:300px,left:70%,right:10px
+**AI Prompt:** *"A hooded stranger sitting at a table in the shadows in the corner of a dark medieval tavern, fantasy art style, ethereal atmosphere, magical elements"*
+[FLUX.2 Klein 9B.](https://pixlr.com/community/6b1ed86ba44f3a6065de17b0)
+}}
+
 {{wide
 <div style="height: 260px">
 
@@ -524,6 +591,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 
 {{imageMaskEdge7,--offset:-300px,--rotation:180
 ![sewers](Illustrations/sewers.png){width:120%,position:absolute,top:-240px,right:-40px,transform:scaleX(1)rotate(10deg)}
+}}
+
+{{artist,top:320px,left:70%,right:10px
+**AI Prompt:** *"Dark, damp medieval sewers, fantasy art style, ethereal atmosphere, magical elements"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1ed913a7d7f216e25383d6)
 }}
 
 {{wide
@@ -541,9 +613,13 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 {{imageMaskEdge8,--offset:-200px,--rotation:180
 ![The Kobolds](Illustrations/thekobolds-thumb.png){width:100%,position:absolute,top:-120px,right:0px}
 }}
+{{artist,top:400px,left:70%,right:10px
+**AI Prompt:** *"Medieval kids who are all part of a club called The Kobolds, having fun in their clubhouse., fantasy art style, ethereal atmosphere, magical elements"*
+[FLUX.2 Klein 9B.](https://pixlr.com/community/6b1edf2411a76e1522d16bf6)
+}}
 
 {{wide
-<div style="height: 340px">
+<div style="height: 360px">
 
 </div>
 }}
@@ -558,8 +634,13 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 ![Random dungeons](Illustrations/randomdungeons-thumb.png){width:100%,position:absolute,top:-120px,right:0px}
 }}
 
+{{artist,top:400px,left:70%,right:10px
+**AI Prompt:** *"A magical random shifting dungeon, seen from an isometric viewpoint, the rooms altering themselves., fantasy art style, ethereal atmosphere, magical elements"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1edfe761dc67a7b1f5900bd)
+}}
+
 {{wide
-<div style="height: 340px">
+<div style="height: 360px">
 
 </div>
 }}
@@ -572,6 +653,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 
 {{imageMaskEdge7,--offset:-300px,--rotation:180
 ![The Ancient Crypt](Illustrations/the_ancient_crypt.png){width:816px,position:absolute,top:-160px,right:0px}
+}}
+
+{{artist,top:310px,left:70%,right:10px
+**AI Prompt:** *"An ancient crypt in a dungeon (Fantasy Art)"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1f09c8a44f3a6065e61a58)
 }}
 
 {{wide
@@ -587,7 +673,12 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 {{footnote Quests}}
 
 {{imageMaskEdge7,--offset:-300px,--rotation:180
-![The Lair of Bithia](Illustrations/lair_of_bithia.png){width:800px,top:-260px,right:0px,margin-top:10px,wrapLeft}
+![The Lair of Bithia](Illustrations/lair_of_bithia.png){width:816px,position:absolute,top:-240px,right:0px}
+}}
+
+{{artist,top:300px,left:70%,right:10px
+**AI Prompt:** *"Flooded medieval catacombs with spiders crawling on the ceiling (Fantasy Art) (Dimly lit)"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1f0a05a44f3a6065e6274b)
 }}
 
 {{wide
@@ -603,7 +694,12 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 {{footnote Quests}}
 
 {{imageMaskEdge8,--offset:-300px,--rotation:180
-![Deathwind Caves](Illustrations/deathwind_caves.png){width:100%,position:absolute,top:-260px,right:0px}
+![Deathwind Caves](Illustrations/deathwind_caves.png){width:816px,position:absolute,top:-260px,right:0px}
+}}
+
+{{artist,top:300px,left:70%,right:10px
+**AI Prompt:** *"A dark cave deep underground. bats fly around the ceiling (Fantasy Art) (Dimly lit)"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b1f0a82e90a1d702a68a6d8)
 }}
 
 {{wide
@@ -620,6 +716,11 @@ Consectetur mollit minim ipsum fugiat nisi ullamco ullamco sint laborum ullamco 
 
 {{imageMaskEdge8,--offset:-320px,--rotation:180
 ![Library](Illustrations/library.png){width:100%,position:absolute,top:-240px,right:0px}
+}}
+
+{{artist,top:300px,left:70%,right:10px
+**AI Prompt:** *"An ancient medieval library, fantasy art style, ethereal atmosphere, magical elements"*
+[FLUX.2 Klein 9B](https://pixlr.com/community/6b200724b745f586a89dc9be)
 }}
 
 {{wide
@@ -644,13 +745,17 @@ ___
 
 For use with any fantasy roleplaying ruleset. Play the best game of your life!
 
-{{artist,top:90px,right:30px
+{{artist,top:0px,right:100px
 
 ##### Kids running away in a medieval city
 
 [FLUX.2 Klein 9B](https://pixlr.com/community/6b2007615534964752d94360)
 }}
-![Running Away](Illustrations/runningaway.png){position:absolute,bottom:0,right:-380px,height:100%}
+![Running Away](Illustrations/runningaway.png){position:absolute,bottom:0,right:-440px,height:110%}
+
+___
+
+[https://github.com/PRAEst-76/Honest-Jobs-for-Wayward-Youths](https://github.com/PRAEst-76/Honest-Jobs-for-Wayward-Youths)
 
 {{logo
 ![](https://homebrewery.naturalcrit.com/assets/naturalCritLogoWhite.svg)

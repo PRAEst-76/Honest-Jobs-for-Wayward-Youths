@@ -1,11 +1,5 @@
 # Adventures
 
-Jobs and missions for the players.
-
-## Town Quests
-
-Jobs issued by Sal and Murre relating to the running of the tavern and helping customers.
-
 * **[Serving Suggestions](#serving-suggestion)** :: It's a busy night at the tavern and Sal needs someone[^1^](#1you) to help with the customers.
 * **[Roll up the Barrel](#roll-up-the-barrel)** :: The mead has run out, someone[^1^](#1you) needs to go down to the cellar to bring up another barrel.
 * **[The Lost Wand](#the-lost-wand)** :: An absent minded wizard has dropped his wand somewhere outside the tavern, someone[^1^](#1you) needs to find out before it falls into the wrong hands... or paws.
@@ -18,15 +12,12 @@ Jobs issued by Sal and Murre relating to the running of the tavern and helping c
 * **The Broken Clock** ::
 * **[Mystery Customer](#mystery-customer)** ::
 * **The Sewers** ::
-
-## The Kobolds
-
-More traditional dungeon quests issued by Gilmar Grutto, dealing with exploration, puzzle solving and "mild" combat.
-
 * **[The Ancient Crypt](#the-ancient-crypt)** ::
 * **[The Lair of Bithia](#the-lair-of-bithia)** ::
 * **[Deathwind Caves](#deathwind-caves)** ::
 
----
+<div style="position: absolute; bottom: 80px">
 
-##### ^1^You
+###### ^1^You
+
+</div>
